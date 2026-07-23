@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Utshah 👋
 
-<!--
-**kcutshah30/kcutshah30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Software Engineer based in Melbourne, Australia 🇦🇺
 
-Here are some ideas to get you started:
+I enjoy building reliable backend systems, designing APIs, and solving complex engineering problems. My primary focus is on creating scalable applications with clean architecture and maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+**Languages**
+- Python
+- PHP
+- Ruby
+- TypeScript
+- Java
+
+**Backend**
+- Django
+- Flask
+- Laravel
+- Ruby on Rails
+- REST APIs
+- WebSockets
+
+**Frontend**
+- React
+
+**Databases**
+- PostgreSQL
+- MySQL
+- Redis
+- MongoDB
+
+**Tools**
+- Docker
+- Git
+- GitHub Actions
+- Linux
+
+## Currently
+
+- 🌱 Learning more about distributed systems and cloud infrastructure
+- 💻 Contributing to open source
+- 📚 Continuously improving software engineering skills
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/utshah-bikram-kc/
+
+---
+
+> "Always learning. Always building."
