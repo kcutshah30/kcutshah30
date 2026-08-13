@@ -7,13 +7,14 @@ I enjoy building reliable backend systems, designing APIs, and solving complex e
 ## Tech Stack
 
 **Languages**
+- Java
 - Python
 - PHP
 - Ruby
 - TypeScript
-- Java
 
 **Backend**
+- Spring Boot
 - Django
 - Flask
 - Laravel
